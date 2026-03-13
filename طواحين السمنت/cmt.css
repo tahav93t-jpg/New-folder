@@ -1,0 +1,79 @@
+/* إعادة تعيين الإعدادات الافتراضية */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0,0,0,0.5)), url('5.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* حاوية تسجيل الدخول بتأثير الزجاج */
+.login-container {
+    background: rgba(99, 89, 89, 0.247);
+    backdrop-filter: blur(4px);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    width: 350px;
+    color: rgb(201, 168, 60);
+    border: 1px solid rgba(255, 255, 255, 0.274);
+}
+
+h2 { 
+    margin-bottom: 10px; 
+}
+
+p { 
+    margin-bottom: 20px; 
+    font-size: 0.9rem; 
+    color: rgb(255, 255, 255);
+
+}
+
+/* حقل إدخال الرمز السري */
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    outline: none;
+    text-align: center;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+/* تأثير عند النقر داخل الحقل */
+input[type="password"]:focus {
+    border: 1px solid #007bff;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+/* تنسيق زر الدخول */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #071729;
+    color: rgb(201, 168, 60);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease; /* تم تصحيح القيمة هنا */
+}
+
+button:hover {
+    background-color: #232424;
+}

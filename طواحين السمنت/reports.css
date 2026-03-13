@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    /* دمج الخلفية مع التدرج اللوني الذي اخترته */
+    background: linear-gradient(rgba(19, 20, 29, 0.795), rgba(7, 8, 10, 0)), url('5.jpg');
+    backdrop-filter: blur(px);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: white;
+    padding-top: 100px; /* مساحة لكي لا يختفي المحتوى خلف النافبار الثابت */
+}
+
+/* شريط التنقل الزجاجي */
+.navbar {
+    background: rgba(7, 23, 41, 0.8); /* لون داكن شفاف */
+    backdrop-filter: blur(10px); /* تأثير التغبيش */
+    -webkit-backdrop-filter: blur(10px);
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(201, 168, 60);
+}
+
+.logo {
+    color: rgb(201, 168, 60);    
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-right: 23px; /* مسافة بين الروابط */
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size:0.9rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: rgb(201, 168, 60);
+}
+
+/* حاوية المحتوى والبطاقات */
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.cards-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* تحسين البطاقات الزجاجية */
+.menu-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    padding: 30px;
+    width: 200px;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.menu-card span {
+    font-size: 2.5rem;
+}
+
+.menu-card:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-10px);
+    border-color: rgb(201, 168, 60);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+.table{
+    background: rgba(255, 255, 255, 0.274);
+    backdrop-filter: blur(3px);
+    padding:50px;
+    border-radius: 4%;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.363);
+    text-align: center;
+    width: 600px;
+    color: rgb(0, 0, 0);
+    border: 1px solid rgba(255, 255, 255, 0.274);
+
+}
+.report-header {
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+    border-radius: 2px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(255, 193, 22, 0);
+    color: rgba(255, 255, 255, 0.26);
+}
+
+.header-item {
+    text-align: center;
+}
+
+.header-item .label {
+    display: block;
+    font-size: 0.8rem;
+    color: #ccc; /* لون خفيف للعنوان الجانبي */
+    margin-bottom: 5px;
+}
+
+.header-item .value {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: rgb(201, 168, 60);    
+}
